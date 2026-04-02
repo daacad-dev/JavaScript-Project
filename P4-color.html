@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color picker</title>
+    <style>
+
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #colorPreview{
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 15px;
+        }
+
+        #clearHistory{
+            list-style: none;
+            padding: 0;
+        }
+
+        #clearHistory li{
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>interactive color picker</h1>
+
+    <label for="color">choose a color: </label>
+    <input type="color" name="color" id="color">
+
+    <div id="colorPreview">Color Preview</div>
+
+    <h2>Color History</h2>
+    <ul id="colorHistory"></ul>
+
+    <button id="clearHistory">Clear History</button>
+
+    <script src="P4-color.js"></script>
+</body>
+</html>
